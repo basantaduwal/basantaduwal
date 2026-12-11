@@ -39,7 +39,9 @@
 
 ### 📫 Connect With Me
 
-- GitHub: [@basantaduwal](https://github.com/basantaduwal)
+[![GitHub](https://img.shields.io/badge/GitHub-basantaduwal-181717?style=for-the-badge&logo=github)](https://github.com/basantaduwal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-basantaduwal-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/basantaduwal/)
+[![Email](https://img.shields.io/badge/Email-basantaduwal10%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basantaduwal10@gmail.com)
 
 <div align="center">
   <sub>Thanks for visiting my profile! ⭐️</sub>
