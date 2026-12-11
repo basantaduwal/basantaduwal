@@ -41,6 +41,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-basantaduwal-181717?style=for-the-badge&logo=github)](https://github.com/basantaduwal)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-basantaduwal-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/basantaduwal/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-basanta--d.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://basanta-d.vercel.app)
 [![Email](https://img.shields.io/badge/Email-basantaduwal10%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:basantaduwal10@gmail.com)
 
 <div align="center">
