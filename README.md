@@ -24,17 +24,12 @@
 ### 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js,ts,react,nodejs,python" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js,react,nodejs" alt="Tech Stack" />
 </p>
 
 ---
 
 ### 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=basantaduwal&show_icons=true&theme=tokyonight&hide_border=true" alt="Basanta's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=basantaduwal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=basantaduwal&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
